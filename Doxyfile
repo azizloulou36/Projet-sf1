@@ -1,0 +1,21 @@
+# Doxyfile généré pour l'atelier Doxygen
+
+PROJECT_NAME           = "Jeu SDL2 Deux Joueurs"
+PROJECT_NUMBER         = "1.0"
+PROJECT_BRIEF          = "Mini jeu SDL2 avec deux joueurs, déplacement, saut, vies et score"
+OUTPUT_DIRECTORY       = documentation
+INPUT                  = .
+FILE_PATTERNS          = *.c *.h
+RECURSIVE              = NO
+OUTPUT_LANGUAGE        = French
+OPTIMIZE_OUTPUT_FOR_C  = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+QUIET                  = NO
+WARNINGS               = YES
+HAVE_DOT               = NO

@@ -1,0 +1,90 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.13"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Jeu SDL2 Deux Joueurs:  Fichier source de joueur.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Jeu SDL2 Deux Joueurs
+   &#160;<span id="projectnumber">1.0</span>
+   </div>
+   <div id="projectbrief">Mini jeu SDL2 avec deux joueurs, déplacement, saut, vies et score</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.8.13 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search",false,'Recherche');
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div class="header">
+  <div class="headertitle">
+<div class="title">joueur.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="joueur_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;</div><div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#ifndef JOUEUR_H</span></div><div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;<span class="preprocessor">#define JOUEUR_H</span></div><div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;</div><div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#include &lt;SDL2/SDL.h&gt;</span></div><div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;</div><div class="line"><a name="l00022"></a><span class="lineno"><a class="line" href="structJoueur.html">   22</a></span>&#160;<span class="keyword">typedef</span> <span class="keyword">struct </span>{</div><div class="line"><a name="l00023"></a><span class="lineno"><a class="line" href="structJoueur.html#ad20c25b41ed37bbd7bbbe8746c2160a2">   23</a></span>&#160;    <span class="keywordtype">float</span> x, <a class="code" href="structJoueur.html#ad20c25b41ed37bbd7bbbe8746c2160a2">y</a>;           </div><div class="line"><a name="l00024"></a><span class="lineno"><a class="line" href="structJoueur.html#a77d0ff40f510bbc57879ea2c415e3a50">   24</a></span>&#160;    <span class="keywordtype">float</span> <a class="code" href="structJoueur.html#a77d0ff40f510bbc57879ea2c415e3a50">vitesse</a>;        </div><div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="structJoueur.html#a1e7a132da764b9992a355ba70b48262e">   25</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structJoueur.html#a1e7a132da764b9992a355ba70b48262e">direction</a>;        </div><div class="line"><a name="l00026"></a><span class="lineno"><a class="line" href="structJoueur.html#a312d0e18297a85c2e527d8d0d19d66fb">   26</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structJoueur.html#a312d0e18297a85c2e527d8d0d19d66fb">up</a>;               </div><div class="line"><a name="l00027"></a><span class="lineno"><a class="line" href="structJoueur.html#a57020d9087395c5fadba7feb11bc08fb">   27</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structJoueur.html#a57020d9087395c5fadba7feb11bc08fb">saut</a>;             </div><div class="line"><a name="l00028"></a><span class="lineno"><a class="line" href="structJoueur.html#a6c94f4a1d27fca02335fc1b74c4d0173">   28</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structJoueur.html#a6c94f4a1d27fca02335fc1b74c4d0173">vies</a>;             </div><div class="line"><a name="l00029"></a><span class="lineno"><a class="line" href="structJoueur.html#a680896b9ff71c2762ae653ef6aa7c8ce">   29</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structJoueur.html#a680896b9ff71c2762ae653ef6aa7c8ce">score</a>;            </div><div class="line"><a name="l00030"></a><span class="lineno"><a class="line" href="structJoueur.html#a1f3b1836be3ea632feaefdae234e851f">   30</a></span>&#160;    SDL_Texture *<a class="code" href="structJoueur.html#a1f3b1836be3ea632feaefdae234e851f">texture</a>; </div><div class="line"><a name="l00031"></a><span class="lineno"><a class="line" href="structJoueur.html#a2e5bab7b78bc781ffa5aa89e1bb8b1ea">   31</a></span>&#160;    SDL_Rect <a class="code" href="structJoueur.html#a2e5bab7b78bc781ffa5aa89e1bb8b1ea">source</a>;      </div><div class="line"><a name="l00032"></a><span class="lineno"><a class="line" href="structJoueur.html#a348df0e8a1756900bef499894994c26d">   32</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="structJoueur.html#a348df0e8a1756900bef499894994c26d">largeur</a>, hauteur; </div><div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;} <a class="code" href="structJoueur.html">Joueur</a>;</div><div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;</div><div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;<span class="keywordtype">void</span> <a class="code" href="joueur_8h.html#ae7bc2300b991dbd0dc0bc694890d6497">initJoueur</a>(<a class="code" href="structJoueur.html">Joueur</a> *j, SDL_Renderer *renderer, <span class="keyword">const</span> <span class="keywordtype">char</span> *imagePath, <span class="keywordtype">float</span> xDepart);</div><div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;</div><div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;<span class="keywordtype">void</span> <a class="code" href="joueur_8h.html#a3d4f9f7ae346ad44e704ad3ba10ecd62">afficherJoueur</a>(<a class="code" href="structJoueur.html">Joueur</a> j, SDL_Renderer *renderer);</div><div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;</div><div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;<span class="keywordtype">void</span> <a class="code" href="joueur_8h.html#ad2220883ef9c9f0dec67338305c32787">deplacerJoueur</a>(<a class="code" href="structJoueur.html">Joueur</a> *j, Uint32 dt);</div><div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;</div><div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;<span class="keywordtype">void</span> <a class="code" href="joueur_8h.html#ac83467a1969656c610d8e2b030bb597e">sautJoueur</a>(<a class="code" href="structJoueur.html">Joueur</a> *j, Uint32 dt, <span class="keywordtype">int</span> solY);</div><div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;</div><div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;<span class="preprocessor">#endif</span></div><div class="ttc" id="structJoueur_html_a6c94f4a1d27fca02335fc1b74c4d0173"><div class="ttname"><a href="structJoueur.html#a6c94f4a1d27fca02335fc1b74c4d0173">Joueur::vies</a></div><div class="ttdeci">int vies</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00028">joueur.h:28</a></div></div>
+<div class="ttc" id="structJoueur_html_a312d0e18297a85c2e527d8d0d19d66fb"><div class="ttname"><a href="structJoueur.html#a312d0e18297a85c2e527d8d0d19d66fb">Joueur::up</a></div><div class="ttdeci">int up</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00026">joueur.h:26</a></div></div>
+<div class="ttc" id="joueur_8h_html_a3d4f9f7ae346ad44e704ad3ba10ecd62"><div class="ttname"><a href="joueur_8h.html#a3d4f9f7ae346ad44e704ad3ba10ecd62">afficherJoueur</a></div><div class="ttdeci">void afficherJoueur(Joueur j, SDL_Renderer *renderer)</div><div class="ttdoc">Affiche un joueur à l&amp;#39;écran. </div><div class="ttdef"><b>Definition:</b> <a href="joueur_8c_source.html#l00057">joueur.c:57</a></div></div>
+<div class="ttc" id="structJoueur_html_a1f3b1836be3ea632feaefdae234e851f"><div class="ttname"><a href="structJoueur.html#a1f3b1836be3ea632feaefdae234e851f">Joueur::texture</a></div><div class="ttdeci">SDL_Texture * texture</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00030">joueur.h:30</a></div></div>
+<div class="ttc" id="structJoueur_html_a57020d9087395c5fadba7feb11bc08fb"><div class="ttname"><a href="structJoueur.html#a57020d9087395c5fadba7feb11bc08fb">Joueur::saut</a></div><div class="ttdeci">int saut</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00027">joueur.h:27</a></div></div>
+<div class="ttc" id="structJoueur_html_a2e5bab7b78bc781ffa5aa89e1bb8b1ea"><div class="ttname"><a href="structJoueur.html#a2e5bab7b78bc781ffa5aa89e1bb8b1ea">Joueur::source</a></div><div class="ttdeci">SDL_Rect source</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00031">joueur.h:31</a></div></div>
+<div class="ttc" id="joueur_8h_html_ad2220883ef9c9f0dec67338305c32787"><div class="ttname"><a href="joueur_8h.html#ad2220883ef9c9f0dec67338305c32787">deplacerJoueur</a></div><div class="ttdeci">void deplacerJoueur(Joueur *j, Uint32 dt)</div><div class="ttdoc">Déplace le joueur horizontalement. </div><div class="ttdef"><b>Definition:</b> <a href="joueur_8c_source.html#l00074">joueur.c:74</a></div></div>
+<div class="ttc" id="structJoueur_html_ad20c25b41ed37bbd7bbbe8746c2160a2"><div class="ttname"><a href="structJoueur.html#ad20c25b41ed37bbd7bbbe8746c2160a2">Joueur::y</a></div><div class="ttdeci">float y</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00023">joueur.h:23</a></div></div>
+<div class="ttc" id="joueur_8h_html_ac83467a1969656c610d8e2b030bb597e"><div class="ttname"><a href="joueur_8h.html#ac83467a1969656c610d8e2b030bb597e">sautJoueur</a></div><div class="ttdeci">void sautJoueur(Joueur *j, Uint32 dt, int solY)</div><div class="ttdoc">Gère le saut et la gravité du joueur. </div><div class="ttdef"><b>Definition:</b> <a href="joueur_8c_source.html#l00089">joueur.c:89</a></div></div>
+<div class="ttc" id="structJoueur_html"><div class="ttname"><a href="structJoueur.html">Joueur</a></div><div class="ttdoc">Structure qui représente un joueur dans le jeu. </div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00022">joueur.h:22</a></div></div>
+<div class="ttc" id="structJoueur_html_a680896b9ff71c2762ae653ef6aa7c8ce"><div class="ttname"><a href="structJoueur.html#a680896b9ff71c2762ae653ef6aa7c8ce">Joueur::score</a></div><div class="ttdeci">int score</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00029">joueur.h:29</a></div></div>
+<div class="ttc" id="structJoueur_html_a348df0e8a1756900bef499894994c26d"><div class="ttname"><a href="structJoueur.html#a348df0e8a1756900bef499894994c26d">Joueur::largeur</a></div><div class="ttdeci">int largeur</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00032">joueur.h:32</a></div></div>
+<div class="ttc" id="structJoueur_html_a1e7a132da764b9992a355ba70b48262e"><div class="ttname"><a href="structJoueur.html#a1e7a132da764b9992a355ba70b48262e">Joueur::direction</a></div><div class="ttdeci">int direction</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00025">joueur.h:25</a></div></div>
+<div class="ttc" id="joueur_8h_html_ae7bc2300b991dbd0dc0bc694890d6497"><div class="ttname"><a href="joueur_8h.html#ae7bc2300b991dbd0dc0bc694890d6497">initJoueur</a></div><div class="ttdeci">void initJoueur(Joueur *j, SDL_Renderer *renderer, const char *imagePath, float xDepart)</div><div class="ttdoc">Initialise un joueur. </div><div class="ttdef"><b>Definition:</b> <a href="joueur_8c_source.html#l00024">joueur.c:24</a></div></div>
+<div class="ttc" id="structJoueur_html_a77d0ff40f510bbc57879ea2c415e3a50"><div class="ttname"><a href="structJoueur.html#a77d0ff40f510bbc57879ea2c415e3a50">Joueur::vitesse</a></div><div class="ttdeci">float vitesse</div><div class="ttdef"><b>Definition:</b> <a href="joueur_8h_source.html#l00024">joueur.h:24</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="doxygen.png" alt="doxygen"/>
+</a> 1.8.13
+</small></address>
+</body>
+</html>

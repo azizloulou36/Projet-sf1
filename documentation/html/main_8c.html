@@ -1,0 +1,671 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.13"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Jeu SDL2 Deux Joueurs: Référence du fichier main.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Jeu SDL2 Deux Joueurs
+   &#160;<span id="projectnumber">1.0</span>
+   </div>
+   <div id="projectbrief">Mini jeu SDL2 avec deux joueurs, déplacement, saut, vies et score</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.8.13 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search",false,'Recherche');
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle">
+<div class="title">Référence du fichier main.c</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Programme principal du jeu SDL2 à deux joueurs.  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &lt;SDL2/SDL.h&gt;</code><br />
+<code>#include &lt;SDL2/SDL_image.h&gt;</code><br />
+<code>#include &lt;SDL2/SDL_ttf.h&gt;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="joueur_8h_source.html">joueur.h</a>&quot;</code><br />
+</div>
+<p><a href="main_8c_source.html">Aller au code source de ce fichier.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:a8a90aead16cec7dea40be2efb890cd17"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a8a90aead16cec7dea40be2efb890cd17">initialiserSDL</a> (SDL_Window **window, SDL_Renderer **renderer)</td></tr>
+<tr class="memdesc:a8a90aead16cec7dea40be2efb890cd17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise SDL, SDL_image, SDL_ttf, la fenêtre et le renderer.  <a href="#a8a90aead16cec7dea40be2efb890cd17">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a8a90aead16cec7dea40be2efb890cd17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1c9078815f2b8dad4dd9d8e6b1eaf80"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#ac1c9078815f2b8dad4dd9d8e6b1eaf80">chargerTextures</a> (SDL_Renderer *renderer, SDL_Texture **background, SDL_Texture **coeur)</td></tr>
+<tr class="memdesc:ac1c9078815f2b8dad4dd9d8e6b1eaf80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge les textures du background et des cœurs.  <a href="#ac1c9078815f2b8dad4dd9d8e6b1eaf80">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ac1c9078815f2b8dad4dd9d8e6b1eaf80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab39304c0820663f97aa4454ab03b33f0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#ab39304c0820663f97aa4454ab03b33f0">chargerPolice</a> (TTF_Font **font)</td></tr>
+<tr class="memdesc:ab39304c0820663f97aa4454ab03b33f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge la police utilisée pour afficher les scores.  <a href="#ab39304c0820663f97aa4454ab03b33f0">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ab39304c0820663f97aa4454ab03b33f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab23f164f0db211435ec8cf6e935a593c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#ab23f164f0db211435ec8cf6e935a593c">initialiserJeu</a> (<a class="el" href="structJoueur.html">Joueur</a> *j1, <a class="el" href="structJoueur.html">Joueur</a> *j2, SDL_Renderer *renderer)</td></tr>
+<tr class="memdesc:ab23f164f0db211435ec8cf6e935a593c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise les deux joueurs du jeu.  <a href="#ab23f164f0db211435ec8cf6e935a593c">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ab23f164f0db211435ec8cf6e935a593c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea1f414a0e0c162c412b9d1f8b9c6caf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#aea1f414a0e0c162c412b9d1f8b9c6caf">gererEvenements</a> (SDL_Event *event, int *running, <a class="el" href="structJoueur.html">Joueur</a> *j1, <a class="el" href="structJoueur.html">Joueur</a> *j2)</td></tr>
+<tr class="memdesc:aea1f414a0e0c162c412b9d1f8b9c6caf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gère les événements clavier et la fermeture de la fenêtre.  <a href="#aea1f414a0e0c162c412b9d1f8b9c6caf">Plus de détails...</a><br /></td></tr>
+<tr class="separator:aea1f414a0e0c162c412b9d1f8b9c6caf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1cb088370edb0a0e88ee44679abdd70a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a1cb088370edb0a0e88ee44679abdd70a">mettreAJourJeu</a> (<a class="el" href="structJoueur.html">Joueur</a> *j1, <a class="el" href="structJoueur.html">Joueur</a> *j2, Uint32 dt)</td></tr>
+<tr class="memdesc:a1cb088370edb0a0e88ee44679abdd70a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Met à jour la position et le saut des joueurs.  <a href="#a1cb088370edb0a0e88ee44679abdd70a">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a1cb088370edb0a0e88ee44679abdd70a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f3fd67ff07e9aed24d1a3459cd486bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a9f3fd67ff07e9aed24d1a3459cd486bb">afficherJeu</a> (SDL_Renderer *renderer, SDL_Texture *background, SDL_Texture *coeur, TTF_Font *font, <a class="el" href="structJoueur.html">Joueur</a> j1, <a class="el" href="structJoueur.html">Joueur</a> j2)</td></tr>
+<tr class="memdesc:a9f3fd67ff07e9aed24d1a3459cd486bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Affiche tous les éléments du jeu.  <a href="#a9f3fd67ff07e9aed24d1a3459cd486bb">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a9f3fd67ff07e9aed24d1a3459cd486bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51915b4092d99299bdfb79a4da8b8ab9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a51915b4092d99299bdfb79a4da8b8ab9">nettoyerRessources</a> (SDL_Window *window, SDL_Renderer *renderer, SDL_Texture *background, SDL_Texture *coeur, TTF_Font *font, <a class="el" href="structJoueur.html">Joueur</a> *j1, <a class="el" href="structJoueur.html">Joueur</a> *j2)</td></tr>
+<tr class="memdesc:a51915b4092d99299bdfb79a4da8b8ab9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libère toutes les ressources utilisées par le jeu.  <a href="#a51915b4092d99299bdfb79a4da8b8ab9">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a51915b4092d99299bdfb79a4da8b8ab9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e48a8b451b9793097e673de90498c85"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a1e48a8b451b9793097e673de90498c85">afficherCoeurs</a> (SDL_Renderer *renderer, SDL_Texture *coeur, <a class="el" href="structJoueur.html">Joueur</a> j1, <a class="el" href="structJoueur.html">Joueur</a> j2)</td></tr>
+<tr class="memdesc:a1e48a8b451b9793097e673de90498c85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Affiche les cœurs représentant les vies des deux joueurs.  <a href="#a1e48a8b451b9793097e673de90498c85">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a1e48a8b451b9793097e673de90498c85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc">afficherScores</a> (SDL_Renderer *renderer, TTF_Font *font, <a class="el" href="structJoueur.html">Joueur</a> j1, <a class="el" href="structJoueur.html">Joueur</a> j2)</td></tr>
+<tr class="memdesc:a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Affiche les scores des deux joueurs.  <a href="#a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fonction principale du programme.  <a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Programme principal du jeu SDL2 à deux joueurs. </p>
+<dl class="section author"><dt>Auteur</dt><dd>Mohamed Aziz Loulou </dd></dl>
+<dl class="section version"><dt>Version</dt><dd>1.0 </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>2026</dd></dl>
+<p>Ce fichier contient la boucle principale du jeu. Il initialise SDL2, charge les images et la police, gère les événements clavier, met à jour les joueurs, affiche le jeu et libère les ressources. </p>
+
+<p class="definition">Définition dans le fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="a1e48a8b451b9793097e673de90498c85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e48a8b451b9793097e673de90498c85">&#9670;&nbsp;</a></span>afficherCoeurs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void afficherCoeurs </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture *&#160;</td>
+          <td class="paramname"><em>coeur</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Affiche les cœurs représentant les vies des deux joueurs. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour l'affichage. </td></tr>
+    <tr><td class="paramname">coeur</td><td>Texture du cœur. </td></tr>
+    <tr><td class="paramname">j1</td><td>Premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Deuxième joueur. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00272">272</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a9f3fd67ff07e9aed24d1a3459cd486bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f3fd67ff07e9aed24d1a3459cd486bb">&#9670;&nbsp;</a></span>afficherJeu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void afficherJeu </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture *&#160;</td>
+          <td class="paramname"><em>background</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture *&#160;</td>
+          <td class="paramname"><em>coeur</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TTF_Font *&#160;</td>
+          <td class="paramname"><em>font</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Affiche tous les éléments du jeu. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour l'affichage. </td></tr>
+    <tr><td class="paramname">background</td><td>Texture du background. </td></tr>
+    <tr><td class="paramname">coeur</td><td>Texture du cœur. </td></tr>
+    <tr><td class="paramname">font</td><td>Police utilisée pour les scores. </td></tr>
+    <tr><td class="paramname">j1</td><td>Premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Deuxième joueur. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00311">311</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e4cdcfbcf6c8956d8f8cfe3ca5fb1bc">&#9670;&nbsp;</a></span>afficherScores()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void afficherScores </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TTF_Font *&#160;</td>
+          <td class="paramname"><em>font</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Affiche les scores des deux joueurs. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour l'affichage. </td></tr>
+    <tr><td class="paramname">font</td><td>Police utilisée pour le texte. </td></tr>
+    <tr><td class="paramname">j1</td><td>Premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Deuxième joueur. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00289">289</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="ab39304c0820663f97aa4454ab03b33f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab39304c0820663f97aa4454ab03b33f0">&#9670;&nbsp;</a></span>chargerPolice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void chargerPolice </td>
+          <td>(</td>
+          <td class="paramtype">TTF_Font **&#160;</td>
+          <td class="paramname"><em>font</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Charge la police utilisée pour afficher les scores. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">font</td><td>Adresse du pointeur vers la police TTF. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00208">208</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="ac1c9078815f2b8dad4dd9d8e6b1eaf80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1c9078815f2b8dad4dd9d8e6b1eaf80">&#9670;&nbsp;</a></span>chargerTextures()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void chargerTextures </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture **&#160;</td>
+          <td class="paramname"><em>background</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture **&#160;</td>
+          <td class="paramname"><em>coeur</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Charge les textures du background et des cœurs. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour créer les textures. </td></tr>
+    <tr><td class="paramname">background</td><td>Adresse de la texture du background. </td></tr>
+    <tr><td class="paramname">coeur</td><td>Adresse de la texture du cœur. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00189">189</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="aea1f414a0e0c162c412b9d1f8b9c6caf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea1f414a0e0c162c412b9d1f8b9c6caf">&#9670;&nbsp;</a></span>gererEvenements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gererEvenements </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Event *&#160;</td>
+          <td class="paramname"><em>event</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>running</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gère les événements clavier et la fermeture de la fenêtre. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>Pointeur vers l'événement SDL. </td></tr>
+    <tr><td class="paramname">running</td><td>Pointeur vers la variable de contrôle de la boucle principale. </td></tr>
+    <tr><td class="paramname">j1</td><td>Pointeur vers le premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Pointeur vers le deuxième joueur. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00223">223</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="ab23f164f0db211435ec8cf6e935a593c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab23f164f0db211435ec8cf6e935a593c">&#9670;&nbsp;</a></span>initialiserJeu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void initialiserJeu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initialise les deux joueurs du jeu. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">j1</td><td>Pointeur vers le premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Pointeur vers le deuxième joueur. </td></tr>
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour créer les textures des joueurs. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00217">217</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a8a90aead16cec7dea40be2efb890cd17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a90aead16cec7dea40be2efb890cd17">&#9670;&nbsp;</a></span>initialiserSDL()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void initialiserSDL </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Window **&#160;</td>
+          <td class="paramname"><em>window</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Renderer **&#160;</td>
+          <td class="paramname"><em>renderer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initialise SDL, SDL_image, SDL_ttf, la fenêtre et le renderer. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">window</td><td>Adresse du pointeur vers la fenêtre SDL. </td></tr>
+    <tr><td class="paramname">renderer</td><td>Adresse du pointeur vers le renderer SDL. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00157">157</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&nbsp;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fonction principale du programme. </p>
+<dl class="section return"><dt>Renvoie</dt><dd>0 si le programme se termine correctement. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00121">121</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a1cb088370edb0a0e88ee44679abdd70a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cb088370edb0a0e88ee44679abdd70a">&#9670;&nbsp;</a></span>mettreAJourJeu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mettreAJourJeu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Uint32&#160;</td>
+          <td class="paramname"><em>dt</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Met à jour la position et le saut des joueurs. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">j1</td><td>Pointeur vers le premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Pointeur vers le deuxième joueur. </td></tr>
+    <tr><td class="paramname">dt</td><td>Temps écoulé entre deux images. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00264">264</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+<a id="a51915b4092d99299bdfb79a4da8b8ab9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51915b4092d99299bdfb79a4da8b8ab9">&#9670;&nbsp;</a></span>nettoyerRessources()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nettoyerRessources </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Window *&#160;</td>
+          <td class="paramname"><em>window</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture *&#160;</td>
+          <td class="paramname"><em>background</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Texture *&#160;</td>
+          <td class="paramname"><em>coeur</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TTF_Font *&#160;</td>
+          <td class="paramname"><em>font</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Libère toutes les ressources utilisées par le jeu. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">window</td><td>Fenêtre SDL. </td></tr>
+    <tr><td class="paramname">renderer</td><td>Renderer SDL. </td></tr>
+    <tr><td class="paramname">background</td><td>Texture du background. </td></tr>
+    <tr><td class="paramname">coeur</td><td>Texture du cœur. </td></tr>
+    <tr><td class="paramname">font</td><td>Police TTF. </td></tr>
+    <tr><td class="paramname">j1</td><td>Pointeur vers le premier joueur. </td></tr>
+    <tr><td class="paramname">j2</td><td>Pointeur vers le deuxième joueur. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="main_8c_source.html#l00325">325</a> du fichier <a class="el" href="main_8c_source.html">main.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="doxygen.png" alt="doxygen"/>
+</a> 1.8.13
+</small></address>
+</body>
+</html>

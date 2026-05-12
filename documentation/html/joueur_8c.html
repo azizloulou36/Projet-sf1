@@ -1,0 +1,291 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.13"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Jeu SDL2 Deux Joueurs: Référence du fichier joueur.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Jeu SDL2 Deux Joueurs
+   &#160;<span id="projectnumber">1.0</span>
+   </div>
+   <div id="projectbrief">Mini jeu SDL2 avec deux joueurs, déplacement, saut, vies et score</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.8.13 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search",false,'Recherche');
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle">
+<div class="title">Référence du fichier joueur.c</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implémentation des fonctions de gestion du joueur.  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="joueur_8h_source.html">joueur.h</a>&quot;</code><br />
+<code>#include &lt;SDL2/SDL_image.h&gt;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+</div>
+<p><a href="joueur_8c_source.html">Aller au code source de ce fichier.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:ae7bc2300b991dbd0dc0bc694890d6497"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="joueur_8c.html#ae7bc2300b991dbd0dc0bc694890d6497">initJoueur</a> (<a class="el" href="structJoueur.html">Joueur</a> *j, SDL_Renderer *renderer, const char *imagePath, float xDepart)</td></tr>
+<tr class="memdesc:ae7bc2300b991dbd0dc0bc694890d6497"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise un joueur.  <a href="#ae7bc2300b991dbd0dc0bc694890d6497">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ae7bc2300b991dbd0dc0bc694890d6497"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d4f9f7ae346ad44e704ad3ba10ecd62"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="joueur_8c.html#a3d4f9f7ae346ad44e704ad3ba10ecd62">afficherJoueur</a> (<a class="el" href="structJoueur.html">Joueur</a> j, SDL_Renderer *renderer)</td></tr>
+<tr class="memdesc:a3d4f9f7ae346ad44e704ad3ba10ecd62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Affiche un joueur à l'écran.  <a href="#a3d4f9f7ae346ad44e704ad3ba10ecd62">Plus de détails...</a><br /></td></tr>
+<tr class="separator:a3d4f9f7ae346ad44e704ad3ba10ecd62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2220883ef9c9f0dec67338305c32787"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="joueur_8c.html#ad2220883ef9c9f0dec67338305c32787">deplacerJoueur</a> (<a class="el" href="structJoueur.html">Joueur</a> *j, Uint32 dt)</td></tr>
+<tr class="memdesc:ad2220883ef9c9f0dec67338305c32787"><td class="mdescLeft">&#160;</td><td class="mdescRight">Déplace le joueur horizontalement.  <a href="#ad2220883ef9c9f0dec67338305c32787">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ad2220883ef9c9f0dec67338305c32787"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac83467a1969656c610d8e2b030bb597e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="joueur_8c.html#ac83467a1969656c610d8e2b030bb597e">sautJoueur</a> (<a class="el" href="structJoueur.html">Joueur</a> *j, Uint32 dt, int solY)</td></tr>
+<tr class="memdesc:ac83467a1969656c610d8e2b030bb597e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gère le saut et la gravité du joueur.  <a href="#ac83467a1969656c610d8e2b030bb597e">Plus de détails...</a><br /></td></tr>
+<tr class="separator:ac83467a1969656c610d8e2b030bb597e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Implémentation des fonctions de gestion du joueur. </p>
+<dl class="section author"><dt>Auteur</dt><dd>Mohamed Aziz Loulou </dd></dl>
+<dl class="section version"><dt>Version</dt><dd>1.0 </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>2026</dd></dl>
+<p>Ce fichier contient les fonctions nécessaires pour initialiser, afficher, déplacer et faire sauter un joueur dans le jeu SDL2. </p>
+
+<p class="definition">Définition dans le fichier <a class="el" href="joueur_8c_source.html">joueur.c</a>.</p>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="a3d4f9f7ae346ad44e704ad3ba10ecd62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d4f9f7ae346ad44e704ad3ba10ecd62">&#9670;&nbsp;</a></span>afficherJoueur()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void afficherJoueur </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a>&#160;</td>
+          <td class="paramname"><em>j</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Affiche un joueur à l'écran. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">j</td><td><a class="el" href="structJoueur.html" title="Structure qui représente un joueur dans le jeu. ">Joueur</a> à afficher. </td></tr>
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour l'affichage. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="joueur_8c_source.html#l00057">57</a> du fichier <a class="el" href="joueur_8c_source.html">joueur.c</a>.</p>
+
+</div>
+</div>
+<a id="ad2220883ef9c9f0dec67338305c32787"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2220883ef9c9f0dec67338305c32787">&#9670;&nbsp;</a></span>deplacerJoueur()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void deplacerJoueur </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Uint32&#160;</td>
+          <td class="paramname"><em>dt</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Déplace le joueur horizontalement. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">j</td><td>Pointeur vers le joueur à déplacer. </td></tr>
+    <tr><td class="paramname">dt</td><td>Temps écoulé entre deux images. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="joueur_8c_source.html#l00074">74</a> du fichier <a class="el" href="joueur_8c_source.html">joueur.c</a>.</p>
+
+</div>
+</div>
+<a id="ae7bc2300b991dbd0dc0bc694890d6497"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7bc2300b991dbd0dc0bc694890d6497">&#9670;&nbsp;</a></span>initJoueur()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void initJoueur </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SDL_Renderer *&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>imagePath</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>xDepart</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Initialise un joueur. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">j</td><td>Pointeur vers le joueur à initialiser. </td></tr>
+    <tr><td class="paramname">renderer</td><td>Renderer SDL utilisé pour créer la texture. </td></tr>
+    <tr><td class="paramname">imagePath</td><td>Chemin de l'image du joueur. </td></tr>
+    <tr><td class="paramname">xDepart</td><td>Position initiale du joueur sur l'axe X. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="joueur_8c_source.html#l00024">24</a> du fichier <a class="el" href="joueur_8c_source.html">joueur.c</a>.</p>
+
+</div>
+</div>
+<a id="ac83467a1969656c610d8e2b030bb597e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac83467a1969656c610d8e2b030bb597e">&#9670;&nbsp;</a></span>sautJoueur()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void sautJoueur </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structJoueur.html">Joueur</a> *&#160;</td>
+          <td class="paramname"><em>j</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Uint32&#160;</td>
+          <td class="paramname"><em>dt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>solY</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gère le saut et la gravité du joueur. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">j</td><td>Pointeur vers le joueur. </td></tr>
+    <tr><td class="paramname">dt</td><td>Temps écoulé entre deux images. </td></tr>
+    <tr><td class="paramname">solY</td><td>Position du sol sur l'axe Y. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>Rien. </dd></dl>
+
+<p class="definition">Définition à la ligne <a class="el" href="joueur_8c_source.html#l00089">89</a> du fichier <a class="el" href="joueur_8c_source.html">joueur.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="doxygen.png" alt="doxygen"/>
+</a> 1.8.13
+</small></address>
+</body>
+</html>
